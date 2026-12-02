@@ -35,10 +35,16 @@
       Data is not used for advertising or analytics.
     </p>
     <p>
-      The only exception: when the user chooses to use the feature that organizes events and to-dos
-      with natural-language commands, the relevant content is sent to Anthropic through the user's own
-      Claude Code.
+      The only exception: only when the user uses the AI feature (organizing events and to-dos with
+      natural-language commands), the following is sent to Anthropic through the Claude Code that the user
+      is signed in to:
     </p>
+    <ul>
+      <li>The command the user typed (and earlier turns of the same conversation)</li>
+      <li>Events from yesterday to 14 days ahead: title, time, location, and whether it is all-day (event descriptions are not sent)</li>
+      <li>Incomplete to-dos: title, due date, priority, and the first 200 characters of notes</li>
+      <li>The list of calendar names</li>
+    </ul>
 
     <h2>Google API Services User Data Policy</h2>
     <p>
@@ -78,9 +84,15 @@
       <h2>공유</h2>
       <p>외부 서버로 전송하거나 제3자와 공유하지 않으며, 광고나 분석에 쓰지 않습니다.</p>
       <p>
-        단, 일정과 할 일을 자연어로 정리하는 기능을 사용자가 쓸 때에만 해당 내용이 사용자의
-        Claude Code를 통해 Anthropic에 전송됩니다.
+        단, AI 기능(일정과 할 일을 자연어 명령으로 정리하는 기능)을 사용자가 쓸 때에만, 사용자가 로그인한
+        Claude Code를 통해 아래 내용이 Anthropic에 전송됩니다.
       </p>
+      <ul>
+        <li>사용자가 입력한 명령(같은 대화의 앞선 주고받기 포함)</li>
+        <li>일정: 어제부터 14일 뒤까지의 제목·시간·장소·종일 여부(일정 설명은 보내지 않음)</li>
+        <li>할 일: 미완료 할 일의 제목·마감일·우선순위·메모 앞 200자</li>
+        <li>캘린더 이름 목록</li>
+      </ul>
 
       <h2>Google API 서비스 사용자 데이터 정책</h2>
       <p>
