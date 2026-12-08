@@ -22,7 +22,7 @@
       <li>Google Calendar events</li>
       <li>Google Tasks to-dos</li>
       <li>The app's own hidden folder in Google Drive (appDataFolder), which stores the app's settings and board layout. The app cannot see any other Drive files.</li>
-      <li>YouTube channel statistics (read-only, via the YouTube Data API and YouTube Analytics API): the channel name and picture, subscriber and view counts, recent videos (title, upload date, length, views, likes, comments), and daily views, watch time, and subscribers gained and lost for the last 28 days. This data is cached only on the user's PC, is not uploaded to Google Drive, is not sent to the AI feature, and is never sent to any external server.</li>
+      <li>Statistics of the YouTube channels the user connects (read-only, via the YouTube Data API and YouTube Analytics API): for each channel, its name and picture, subscriber and view counts, recent videos (title, upload date, length, views, likes, comments), and daily views, watch time, and subscribers gained and lost for the last 28 days. This data is cached only on the user's PC, is not uploaded to Google Drive, is not sent to the AI feature, and is never sent to any external server. The only exception: the channel ID and name chosen for each widget are synced through the app's own hidden Google Drive folder (appDataFolder) so the same widget shows the same channel on the user's other PC; the statistics are not synced.</li>
     </ul>
 
     <h2>Where the data is stored</h2>
@@ -82,7 +82,7 @@
         <li>Google 캘린더 일정</li>
         <li>Google Tasks 할 일</li>
         <li>Google 드라이브의 앱 전용 숨김 폴더(appDataFolder): 앱의 설정과 보드 배치를 저장합니다. 드라이브의 다른 파일은 볼 수 없습니다.</li>
-        <li>유튜브 채널 통계(읽기 전용, YouTube Data API·YouTube Analytics API): 채널 이름·사진, 구독자 수·조회수, 최근 영상(제목·업로드 날짜·길이·조회수·좋아요·댓글 수), 최근 28일의 일별 조회수·시청 시간·구독자 증감. 이 데이터는 사용자의 PC에만 캐시하며, Google 드라이브에 올리지 않고, AI 기능으로 보내지 않으며, 외부 서버로 전송하지 않습니다.</li>
+        <li>사용자가 연결한 유튜브 채널들의 통계(읽기 전용, YouTube Data API·YouTube Analytics API): 채널마다 이름·사진, 구독자 수·조회수, 최근 영상(제목·업로드 날짜·길이·조회수·좋아요·댓글 수), 최근 28일의 일별 조회수·시청 시간·구독자 증감. 이 데이터는 사용자의 PC에만 캐시하며, Google 드라이브에 올리지 않고, AI 기능으로 보내지 않으며, 외부 서버로 전송하지 않습니다. 다만 위젯마다 고른 채널의 ID와 이름은, 사용자의 다른 PC에서도 같은 위젯이 같은 채널을 보여 주도록 Google 드라이브의 앱 전용 숨김 폴더(appDataFolder)로 동기화하며, 통계는 동기화하지 않습니다.</li>
       </ul>
 
       <h2>저장 위치</h2>
