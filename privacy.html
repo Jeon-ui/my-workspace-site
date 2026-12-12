@@ -9,7 +9,7 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="sub">My Workspace · Effective December 1, 2026 · <a href="#ko">한국어</a></p>
+    <p class="sub">My Workspace · Effective December 1, 2026 · <a href="#ko">한국어</a><br>Last updated: December 12, 2026</p>
 
     <h2>Who uses this app</h2>
     <p>
@@ -21,7 +21,7 @@
     <ul>
       <li>Google Calendar events</li>
       <li>Google Tasks to-dos</li>
-      <li>The app's own hidden folder in Google Drive (appDataFolder), which stores the app's settings and board layout. The app cannot see any other Drive files.</li>
+      <li>The app's own hidden folder in Google Drive (appDataFolder), which stores the app's settings and board layout, and the lab-seminar candidate list: for each paper the user marks as a candidate, its title, authors, journal, DOI, summary, recommendation reasons, and discussion questions, plus the status and note the user enters. It is used only so that the user's other PC shows the same data. When the user removes an item, only a deletion mark is kept (for a seminar candidate, just its DOI), and deletion marks are cleaned up after 30 days. The app cannot see any other Drive files.</li>
       <li>Statistics of the YouTube channels the user connects (read-only, via the YouTube Data API and YouTube Analytics API): for each channel, its name and picture, subscriber and view counts, recent videos (title, upload date, length, views, likes, comments), and daily views, watch time, and subscribers gained and lost for the last 28 days. This data is cached only on the user's PC, is not uploaded to Google Drive, is not sent to the AI feature, and is never sent to any external server. The only exception: the channel ID and name chosen for each widget are synced through the app's own hidden Google Drive folder (appDataFolder) so the same widget shows the same channel on the user's other PC; the statistics are not synced.</li>
     </ul>
 
@@ -46,6 +46,12 @@
       <li>Incomplete to-dos: title, due date, priority, and the first 200 characters of notes</li>
       <li>The list of calendar names</li>
     </ul>
+    <p>
+      The lab-seminar candidate list (paper title, authors, journal, DOI, summary, recommendation reasons,
+      discussion questions, and the user's notes) is not sent to the AI feature. However, when the user presses
+      "Start preparing" for a candidate, the app creates a to-do titled "세미나 준비: &lt;paper title&gt;" (notes: journal
+      and DOI link), which is then handled like any other to-do above.
+    </p>
 
     <h2>Google API Services User Data Policy</h2>
     <p>
@@ -72,7 +78,7 @@
 
     <div lang="ko" id="ko">
       <h1>개인정보처리방침</h1>
-      <p class="sub">My Workspace · 시행일 2026년 12월 1일</p>
+      <p class="sub">My Workspace · 시행일 2026년 12월 1일<br>최종 수정: 2026년 12월 12일</p>
 
       <h2>사용자</h2>
       <p>My Workspace는 개발자 본인 1명이 개인용으로만 사용하는 앱이며, 다른 사용자에게 배포하지 않습니다.</p>
@@ -81,7 +87,7 @@
       <ul>
         <li>Google 캘린더 일정</li>
         <li>Google Tasks 할 일</li>
-        <li>Google 드라이브의 앱 전용 숨김 폴더(appDataFolder): 앱의 설정과 보드 배치를 저장합니다. 드라이브의 다른 파일은 볼 수 없습니다.</li>
+        <li>Google 드라이브의 앱 전용 숨김 폴더(appDataFolder): 앱의 설정과 보드 배치, 랩세미나 후보 목록을 저장합니다. 세미나 후보 목록에는 사용자가 후보로 고른 논문마다 제목·저자·저널·DOI·요약·추천 이유·토론 질문과, 사용자가 입력한 상태·메모가 들어갑니다. 사용자의 다른 PC에서도 같은 내용을 보여 주는 데에만 씁니다. 사용자가 항목을 지우면 삭제 표시만 남고(세미나 후보는 DOI만), 삭제 표시는 30일 뒤 정리됩니다. 드라이브의 다른 파일은 볼 수 없습니다.</li>
         <li>사용자가 연결한 유튜브 채널들의 통계(읽기 전용, YouTube Data API·YouTube Analytics API): 채널마다 이름·사진, 구독자 수·조회수, 최근 영상(제목·업로드 날짜·길이·조회수·좋아요·댓글 수), 최근 28일의 일별 조회수·시청 시간·구독자 증감. 이 데이터는 사용자의 PC에만 캐시하며, Google 드라이브에 올리지 않고, AI 기능으로 보내지 않으며, 외부 서버로 전송하지 않습니다. 다만 위젯마다 고른 채널의 ID와 이름은, 사용자의 다른 PC에서도 같은 위젯이 같은 채널을 보여 주도록 Google 드라이브의 앱 전용 숨김 폴더(appDataFolder)로 동기화하며, 통계는 동기화하지 않습니다.</li>
       </ul>
 
@@ -100,6 +106,11 @@
         <li>할 일: 미완료 할 일의 제목·마감일·우선순위·메모 앞 200자</li>
         <li>캘린더 이름 목록</li>
       </ul>
+      <p>
+        랩세미나 후보 목록(논문 제목·저자·저널·DOI·요약·추천 이유·토론 질문·사용자 메모)은 AI 기능으로 보내지 않습니다.
+        다만 사용자가 후보의 [준비 시작]을 누르면 "세미나 준비: 논문 제목" 할 일(메모: 저널·DOI 링크)이 만들어지고,
+        이 할 일은 위의 다른 할 일과 똑같이 다뤄집니다.
+      </p>
 
       <h2>Google API 서비스 사용자 데이터 정책</h2>
       <p>
